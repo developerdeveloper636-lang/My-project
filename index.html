@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ընդհանուր Կայք</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Իմ Կայք</h1>
+        <nav>
+            <ul>
+                <li><a href="#home" onclick="selectMenu('home')">Գլխավոր</a></li>
+                <li><a href="#about" onclick="selectMenu('about')">Մեր մասին</a></li>
+                <li><a href="#contact" onclick="selectMenu('contact')">Հետադարձ կապ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Գլխավոր էջ</h2>
+        <p>Բարի գալուստ իմ ընդհանուր կայք: Այսօր է՝ <span id="dateTime"></span>.</p>
+    </section>
+
+    <section id="about" style="display: none;">
+        <h2>Մեր մասին</h2>
+        <p>Այս կայքը ստեղծված է սովորելու և փորձարկման համար:</p>
+    </section>
+
+    <section id="contact" style="display: none;">
+        <h2>Հետադարձ կապ</h2>
+        <p>Հետադարձ կապի համար գրեք մեզ: Էլ. փոստ՝ example@email.com</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
